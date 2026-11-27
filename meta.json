@@ -2,31 +2,31 @@
   {
     "ident": "CoopCrewCommander",
     "version": "1.0.0",
-    "download_url": "https://raw.githubusercontent.com/VanguardLabs-DG/pd2-coop-mods/main/zips/CrewCommander.zip"
+    "download_url": "https://raw.githubusercontent.com/dgmods-pd2/pd2-coop-mods/main/zips/CrewCommander.zip"
   },
   {
     "ident": "CoopMonkeepers",
     "version": "87",
-    "download_url": "https://raw.githubusercontent.com/VanguardLabs-DG/pd2-coop-mods/main/zips/Monkeepers.zip"
+    "download_url": "https://raw.githubusercontent.com/dgmods-pd2/pd2-coop-mods/main/zips/Monkeepers.zip"
   },
   {
     "ident": "CoopKeepers",
     "version": "239.3",
-    "download_url": "https://raw.githubusercontent.com/VanguardLabs-DG/pd2-coop-mods/main/zips/Keepers.zip"
+    "download_url": "https://raw.githubusercontent.com/dgmods-pd2/pd2-coop-mods/main/zips/Keepers.zip"
   },
   {
     "ident": "CoopIter",
     "version": "205",
-    "download_url": "https://raw.githubusercontent.com/VanguardLabs-DG/pd2-coop-mods/main/zips/Iter.zip"
+    "download_url": "https://raw.githubusercontent.com/dgmods-pd2/pd2-coop-mods/main/zips/Iter.zip"
   },
   {
     "ident": "CoopBeardLib",
     "version": "5.X",
-    "download_url": "https://raw.githubusercontent.com/VanguardLabs-DG/pd2-coop-mods/main/zips/BeardLib.zip"
+    "download_url": "https://raw.githubusercontent.com/dgmods-pd2/pd2-coop-mods/main/zips/BeardLib.zip"
   },
   {
     "ident": "CoopSilentDLCUnlocker",
     "version": "1.6.2",
-    "download_url": "https://raw.githubusercontent.com/VanguardLabs-DG/pd2-coop-mods/main/zips/SilentDLCUnlocker.zip"
+    "download_url": "https://raw.githubusercontent.com/dgmods-pd2/pd2-coop-mods/main/zips/SilentDLCUnlocker.zip"
   }
 ]

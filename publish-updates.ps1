@@ -5,7 +5,7 @@ param(
 $modsRoot = "D:\SteamLibrary\steamapps\common\PAYDAY 2\mods"
 $repoDir = $PSScriptRoot
 $zipsDir = Join-Path $repoDir "zips"
-$rawZipBase = "https://raw.githubusercontent.com/VanguardLabs-DG/pd2-coop-mods/main/zips"
+$rawZipBase = "https://raw.githubusercontent.com/dgmods-pd2/pd2-coop-mods/main/zips"
 
 $targets = @(
     @{ Folder = "CrewCommander";    Ident = "CoopCrewCommander";    Zip = "CrewCommander.zip" },
